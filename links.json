@@ -1,0 +1,77 @@
+{
+  "brand": "Pixelupsy",
+  "badge": "100% AI-Made Content",
+  "summary": "Hindi and English shorts for a worldwide audience.",
+  "description": "Pixelupsy makes 100% AI-made Hindi and English shorts: mind-blowing facts, Indian mythology kathas, kids bedtime stories, AI music videos, weekly horoscopes, and relatable quotes.",
+  "email": "pixelupsy@gmail.com",
+  "shareText": "Pixelupsy. 100% AI-made shorts in Hindi and English.",
+  "channels": [
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "handle": "@Pixelupsy",
+      "url": "https://www.youtube.com/@Pixelupsy",
+      "campaign": "youtube"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@pixel.upsy",
+      "url": "https://www.instagram.com/pixel.upsy/",
+      "campaign": "instagram"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "handle": "Pixelupsy",
+      "url": "https://www.facebook.com/Pixelupsy",
+      "campaign": "facebook"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Jab Zid Pe Aa Gayi Parvati",
+      "url": "https://youtu.be/oY39DBtKsg8",
+      "youtubeId": "oY39DBtKsg8",
+      "campaign": "jab-zid-pe-aa-gayi-parvati"
+    },
+    {
+      "title": "Bewajah",
+      "url": "https://youtu.be/ACECgq07yJI",
+      "youtubeId": "ACECgq07yJI",
+      "campaign": "bewajah"
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Mind-Blowing Facts",
+      "hindi": "चौंकाने वाले तथ्य",
+      "text": "Science, history, and odd truths told in under a minute."
+    },
+    {
+      "title": "Indian Mythology Kathas",
+      "hindi": "भारतीय पौराणिक कथाएँ",
+      "text": "Gods, vows, and battles from the epics, told as short kathas."
+    },
+    {
+      "title": "Kids Bedtime Stories",
+      "hindi": "बच्चों की कहानियाँ",
+      "text": "Gentle stories for the last few minutes before sleep."
+    },
+    {
+      "title": "AI Music Videos",
+      "hindi": "एआई संगीत वीडियो",
+      "text": "Original songs and visuals made entirely with AI."
+    },
+    {
+      "title": "Weekly Horoscopes",
+      "hindi": "साप्ताहिक राशिफल",
+      "text": "A fresh week-ahead reading in Hindi and English."
+    },
+    {
+      "title": "Relatable Quotes",
+      "hindi": "जानी-पहचानी बातें",
+      "text": "Short lines for a feeling you almost posted."
+    }
+  ]
+}
